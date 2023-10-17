@@ -6,12 +6,7 @@ Das Knoblauchfahne wiki ist eine öffentlich einsehbare Sammlung von für kochak
 
 ## Rezepte
 
-***
 
 ## Anleitungen
 
-***
-
 ## Erklärungen
-
-***
